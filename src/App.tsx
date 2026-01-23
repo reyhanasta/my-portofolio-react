@@ -20,7 +20,7 @@ function HomePage() {
 
 function App() {
   return (
-    <Router>
+    <Router basename="/my-portofolio-react">
       <div className="min-h-screen">
         <Navbar />
         <main>

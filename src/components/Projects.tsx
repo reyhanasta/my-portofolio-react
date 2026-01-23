@@ -12,6 +12,8 @@ import projects from "../data/ProjectList";
 import { FaGithub } from "react-icons/fa";
 import { Link } from "react-router-dom";
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 const Projects = () => {
   return (
     <section
@@ -19,7 +21,7 @@ const Projects = () => {
       className="py-16 md:py-24 bg-linear-to-b from-transparent via-primary/5 to-transparent"
     >
       <div className="container mx-auto px-4">
-        <div className="max-w-4xl mx-auto text-center mb-12 md:mb-10 fade-in">
+        <div className="max-w-4xl mx-auto text-center mb-12 md:mb-10">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4 md:mb-6">
             My Projects
           </h2>
@@ -35,20 +37,19 @@ const Projects = () => {
               project.active && (
                 <Card
                   key={index}
-                  className="overflow-hidden border border-border hover:shadow-2xl hover:shadow-primary/10 transition-transform duration-300 group fade-in-delay-1 hover:-translate-y-2"
+                  className="overflow-hidden border border-border"
                 >
                   <div className="w-full h-40 relative overflow-hidden aspect-video bg-linear-to-br from-primary/20 to-emerald-500/20">
                     <img
-                      src={project.image}
+                      src={`${BASE_URL}${project.image.substring(1)}`}
                       alt={project.title}
-                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                      className="w-full h-full object-cover"
                       loading="lazy"
                     />
-                    <div className="absolute inset-0 bg-linear-to-t from-background/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                   </div>
 
                   <CardHeader>
-                    <CardTitle className="text-lg md:text-lg text-foreground group-hover:text-primary transition-colors">
+                    <CardTitle className="text-lg md:text-lg text-foreground">
                       {project.title}
                     </CardTitle>
                     <CardDescription className="line-clamp-2 md:line-clamp-3 text-sm text-muted-foreground">
@@ -62,7 +63,7 @@ const Projects = () => {
                         <Badge
                           key={tagIndex}
                           variant="outline"
-                          className="bg-primary/10 hover:bg-primary/20 transition-colors text-xs"
+                          className="bg-primary/10 text-xs"
                         >
                           {tag}
                         </Badge>
@@ -74,7 +75,7 @@ const Projects = () => {
                         <Button
                           size="icon-sm"
                           variant="default"
-                          className="w-full bg-primary hover:bg-primary/90 min-h-10 col-span-2"
+                          className="w-full bg-primary min-h-10 col-span-2"
                         >
                           <ArrowRight className="w-4 h-4 " />
                           Details
@@ -84,7 +85,7 @@ const Projects = () => {
                         <Button
                           size="icon-sm"
                           variant="secondary"
-                          className="w-full hover:bg-accent min-h-10"
+                          className="w-full min-h-10"
                           asChild
                         >
                           <a
@@ -101,7 +102,7 @@ const Projects = () => {
                         <Button
                           size="sm"
                           variant="link"
-                          className="w-full hover:bg-accent min-h-10"
+                          className="w-full min-h-10"
                           asChild
                         >
                           <a
@@ -117,7 +118,7 @@ const Projects = () => {
                     </div>
                   </CardContent>
                 </Card>
-              )
+              ),
           )}
         </div>
       </div>

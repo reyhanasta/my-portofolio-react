@@ -2,6 +2,8 @@ import { useTheme } from "@/contexts/ThemeContext";
 import { Moon, Sun } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 export default function Navbar() {
   const { theme, toggleTheme } = useTheme();
 
@@ -23,7 +25,7 @@ export default function Navbar() {
             className="flex items-center gap-2 hover:opacity-80 transition-opacity"
           >
             <img
-              src="/logo_nav.png"
+              src={`${BASE_URL}logo_nav.png`}
               alt="Reyhan Logo"
               className="w-auto h-6 md:h-9 object-contain"
               loading="eager"

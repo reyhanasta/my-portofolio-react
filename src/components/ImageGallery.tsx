@@ -8,6 +8,8 @@ import {
   Image as ImageIcon,
 } from "lucide-react";
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 interface ImageGalleryProps {
   images: string[];
   title: string;
@@ -18,7 +20,7 @@ export default function ImageGallery({ images, title }: ImageGalleryProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [imageError, setImageError] = useState<{ [key: number]: boolean }>({});
 
-  const slides = images.map((image) => ({ src: image }));
+  const slides = images.map((image) => ({ src: `${BASE_URL}${image.substring(1)}` }));
 
   const handlePrevious = () => {
     setCurrentIndex((prev) => (prev === 0 ? images.length - 1 : prev - 1));
@@ -58,7 +60,7 @@ export default function ImageGallery({ images, title }: ImageGalleryProps) {
             </div>
           ) : (
             <img
-              src={images[currentIndex]}
+              src={`${BASE_URL}${images[currentIndex].substring(1)}`}
               alt={`${title} - Screenshot ${currentIndex + 1}`}
               className="absolute top-0 left-0 w-full h-full object-contain bg-muted cursor-pointer transition-transform duration-300 group-hover:scale-105"
               onClick={() => setOpen(true)}
@@ -129,7 +131,7 @@ export default function ImageGallery({ images, title }: ImageGalleryProps) {
                 </div>
               ) : (
                 <img
-                  src={image}
+                  src={`${BASE_URL}${image.substring(1)}`}
                   alt={`${title} thumbnail ${index + 1}`}
                   className="w-full h-full object-cover"
                   onError={() =>

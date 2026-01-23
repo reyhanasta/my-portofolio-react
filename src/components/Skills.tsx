@@ -8,8 +8,8 @@ export default function Skills() {
       id="skills"
       className="min-h-screen flex items-center justify-center px-4 py-20 "
     >
-      <div className="max-w-6xl  mx-auto w-full">
-        <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 fade-in">
+      <div className="max-w-6xl mx-auto w-full">
+        <h2 className="text-4xl md:text-5xl font-bold text-center mb-16">
           Skill & Expertise
         </h2>
 
@@ -17,16 +17,14 @@ export default function Skills() {
           {skills.map((skill) => (
             <Card
               key={skill.name}
-              className="group md:hover:shadow-2xl md:hover:shadow-primary/40 transition-all duration-300 md:hover:-translate-y-1 border-slate-300 bg-white/15 fade-in-delay-1"
+              className="border-slate-300 bg-white/15"
             >
               <Link
                 to={skill.url || ""}
                 target="_blank"
                 className="flex flex-col items-center justify-center p-6 h-full"
               >
-                <div className="text-6xl mb-4 transition-transform duration-300 md:group-hover:scale-110 md:group-hover:rotate-3">
-                  {skill.icon}
-                </div>
+                <div className="text-6xl mb-4 ">{skill.icon}</div>
                 <span className="font-medium text-foreground text-center">
                   {skill.name}
                 </span>
