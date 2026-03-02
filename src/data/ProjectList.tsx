@@ -15,38 +15,38 @@ interface Project {
 }
 
 const projects: Project[] = [
-  {
-    slug: "micro-banking-system",
-    title: "Micro Banking System",
-    description:
-      "Micro banking management system with banking standards, equipped with savings and loans and accounting modules.",
-    fullDescription:
-      "A cooperative management system built specifically for my parents who manage a BTM cooperative. This application adopts banking standards in savings and loans management, with fully integrated accounting modules. The system helps manage member data, daily transactions, automatic interest calculations, and generates accurate real-time financial reports.",
-    image: "/projects/koperasi/thumbnail.png",
-    images: [
-      "/projects/koperasi/thumbnail.png",
-      "/projects/koperasi/dashboard.png",
-      "/projects/koperasi/nasabah.png",
-      "/projects/koperasi/nasabah-detail.png",
-      "/projects/koperasi/pembiayaan.png",
-      "/projects/koperasi/detail-pembiayaan.png",
-      "/projects/koperasi/jurnal-umum.png",
-      "/projects/koperasi/neraca.png",
-      "/projects/koperasi/tutup-kas.png",
-    ],
-    tags: ["Laravel", "MySQL", "Tailwind CSS"],
-    features: [
-      "Member and savings data management",
-      "Savings and loans module with automatic interest calculations",
-      "Integrated double-entry accounting system",
-      "Real-time financial reports (balance sheet, profit/loss, cash flow)",
-      "Monitoring dashboard with interactive charts",
-      "Multi-user with role management",
-    ],
-    challenges:
-      "The biggest challenge was understanding banking accounting standards and implementing them correctly in a double-entry system. The solution was intensive consultation with accountants and regular testing with real data.",
-    active: true,
-  },
+  // {
+  //   slug: "micro-banking-system",
+  //   title: "Micro Banking System",
+  //   description:
+  //     "Micro banking management system with banking standards, equipped with savings and loans and accounting modules.",
+  //   fullDescription:
+  //     "A cooperative management system built specifically for my parents who manage a BTM cooperative. This application adopts banking standards in savings and loans management, with fully integrated accounting modules. The system helps manage member data, daily transactions, automatic interest calculations, and generates accurate real-time financial reports.",
+  //   image: "/projects/koperasi/thumbnail.png",
+  //   images: [
+  //     "/projects/koperasi/thumbnail.png",
+  //     "/projects/koperasi/dashboard.png",
+  //     "/projects/koperasi/nasabah.png",
+  //     "/projects/koperasi/nasabah-detail.png",
+  //     "/projects/koperasi/pembiayaan.png",
+  //     "/projects/koperasi/detail-pembiayaan.png",
+  //     "/projects/koperasi/jurnal-umum.png",
+  //     "/projects/koperasi/neraca.png",
+  //     "/projects/koperasi/tutup-kas.png",
+  //   ],
+  //   tags: ["Laravel", "MySQL", "Tailwind CSS"],
+  //   features: [
+  //     "Member and savings data management",
+  //     "Savings and loans module with automatic interest calculations",
+  //     "Integrated double-entry accounting system",
+  //     "Real-time financial reports (balance sheet, profit/loss, cash flow)",
+  //     "Monitoring dashboard with interactive charts",
+  //     "Multi-user with role management",
+  //   ],
+  //   challenges:
+  //     "The biggest challenge was understanding banking accounting standards and implementing them correctly in a double-entry system. The solution was intensive consultation with accountants and regular testing with real data.",
+  //   active: true,
+  // },
   {
     slug: "invents",
     title: "Asset Management System (Invents)",
